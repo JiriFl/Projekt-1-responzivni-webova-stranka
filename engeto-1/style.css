@@ -1,0 +1,562 @@
+:root {
+  --color-dark: #33292a;
+  --color-light: #644b4f;
+  --color-gray: #333333;
+  --color-red-light: #efa69d;
+  --color-apricot: #e9877b;
+  --default-font-family: "Roboto", sans-serif;
+  --font-weight-bold: 700;
+  --font-weight-semibold: 600;
+
+}
+
+/* .roboto-<uniquifier> {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+} */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--default-font-family);
+}
+
+nav {
+  background-color: var(--color-dark);
+  height: 50px;
+  display: flex;
+  align-items: center;
+}
+
+nav ul {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.hamburger {
+  display: none;
+  height: 25px;
+  width: 30px;
+  margin: 10px;
+}
+
+.hamburger img {
+  height: 100%;
+  width: 100%;
+  display: block;
+}
+
+@media screen and (max-width: 600px) {
+  nav ul a {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .hero__text {
+    font-size: 25px;
+    max-width: 300px;
+  }
+}
+
+nav li {
+  padding-left: 0;
+  padding: 10px;
+  color: white;
+  margin: auto;
+  width: fit-content;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+.hero {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  min-height: 500px;
+  background: url("images/scott-goodwill-y8Ngwq34_Ak-unsplash.jpg") center
+    center/cover no-repeat;
+}
+
+.hero-content {
+  position: absolute;
+  right: 5vw;
+  /* odsazení od pravého okraje */
+  bottom: 4vw;
+  /* odsazení od spodního okraje */
+  color: #fff;
+  text-align: right;
+  font-size: 2.8em;
+  font-weight: bold;
+  max-width: 830px;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.5);
+  z-index: 2;
+}
+
+@media (max-width: 992px) {
+  .hero {
+    background-image: url("images/scott-goodwill-y8Ngwq34_Ak-unsplash.jpg");
+  }
+
+  .hero-content {
+    font-size: 2.3em;
+    right: 3vw;
+    bottom: 3vw;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    background-image: url("images/scott-goodwill-y8Ngwq34_Ak-unsplash.jpg");
+    min-height: 340px;
+    height: 95vh;
+  }
+
+  .hero-content {
+    font-size: 1.4em;
+    right: 3vw;
+    bottom: 4vw;
+    text-align: right;
+    width: 90vw;
+  }
+}
+
+/* ABOUT US */
+
+.about-us {
+  background: #fff;
+  padding: 60px 0;
+}
+
+.about-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px 0 40px;
+}
+
+.about-text {
+  flex: 1 1 0;
+  min-width: 270px;
+}
+
+.about-text h2 {
+  font-size: 2.2em;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.about-text p {
+  font-size: 1.2em;
+  line-height: 1.4;
+}
+
+.about-image {
+  flex: 1 1 0;
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 7px;
+  min-width: 260px;
+  max-width: 380px;
+}
+
+@media (min-width: 768px) {
+  .about-container {
+    flex-direction: row;
+    align-items: stretch;
+    gap: 40px;
+  }
+
+  .about-image,
+  .about-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: stretch;
+  }
+
+  .about-image img {
+    height: 100%;
+    max-height: none;
+  }
+}
+
+/* WHAT WE DO */
+
+.what-we-do {
+  background: #372e2d;
+  color: #fff;
+  text-align: center;
+  padding: 60px 12px 40px 12px;
+}
+
+.what-we-do h2 {
+  font-size: 2.3em;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.what-text {
+  max-width: 730px;
+  margin: 0 auto 52px auto;
+  font-size: 1.2em;
+  line-height: 1.35;
+}
+
+.what-icons {
+  display: flex;
+  flex-direction: column;
+  gap: 46px;
+  /* mezera mezi ikonami na mobilu */
+  align-items: center;
+}
+
+.icon-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.icon-block img {
+  width: 82px;
+  /* upravit dle rozměrů ikon */
+  height: 82px;
+  margin-bottom: 14px;
+}
+
+.icon-label {
+  font-size: 1.35em;
+  font-weight: bold;
+  margin-top: 2px;
+}
+
+/* Tablet a počítač – jedna řada */
+@media (min-width: 768px) {
+  .what-icons {
+    flex-direction: row;
+    justify-content: center;
+    gap: 72px;
+  }
+}
+
+.gallery {
+  display: grid;
+  grid-template-rows: repeat(4, 200px) 100px repeat(3, 200px);
+  grid-template-columns: 100%;
+  gap: 10px;
+  max-width: 1000px;
+  margin: 80px auto;
+}
+
+@media (min-width: 756px) {
+  .gallery {
+    grid-template-rows: repeat(3, 200px);
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.text {
+  background-color: rgb(201, 201, 201);
+  font-size: 32px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gallery-item {
+  flex-shrink: 0;
+}
+
+.photo-1 {
+  background-image: url("images/simon-english-48nerZQCHgo-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.photo-2 {
+  background-image: url("images/james-wheeler-ZOA-cqKuJAA-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.photo-3 {
+  background-image: url("images/daniel-tseng-73lmMKhi2U8-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.photo-4 {
+  background-image: url("images/holly-mandarich-UVyOfX3v0Ls-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.photo-5 {
+  background-image: url("images/patrick-szylar-45bM3XGqnDE-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.photo-6 {
+  background-image: url("images/chung-yee-tsang-wqxCKM0R6R8-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.photo-7 {
+  background-image: url("images/julian-bialowas-ilkTnuMunP8-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.photo-8 {
+  background-image: url("images/matej-drha-rbDzMcJsBkY-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* WHERE DO YOU WANT TO GO? */
+
+.custom-section {
+  background: #6b5254;
+  padding: 60px 0;
+  color: #fff;
+}
+
+.section-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.section-left {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+}
+
+.section-left h2 {
+  font-size: 2.2em;
+  font-weight: bold;
+  line-height: 1.1;
+}
+
+.section-right {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.section-right p {
+  font-size: 1.1em;
+  margin-bottom: 24px;
+}
+
+.contact-btn {
+  align-self: flex-start;
+  background: #fff;
+  color: var(--color-light);
+  font-weight: bold;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.contact-btn:hover {
+  background: #e7e7e7;
+}
+
+/* TABLET: 768px až 992px */
+@media (max-width: 992px) and (min-width: 768px) {
+  .section-container {
+    /* flex-direction: column; */
+    gap: 24px;
+    max-width: 90vw;
+    align-items: stretch;
+  }
+
+  .section-left,
+  .section-right {
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .section-left h2 {
+    font-size: 2em;
+  }
+}
+
+/* MOBIL: do 768px */
+@media (max-width: 768px) {
+  .custom-section {
+    padding: 36px 0;
+  }
+
+  .section-container {
+    flex-direction: column;
+    gap: 18px;
+    max-width: 98vw;
+    align-items: stretch;
+    padding: 0 12px;
+  }
+
+  .section-left h2 {
+    font-size: 1.4em;
+    text-align: left;
+  }
+
+  .section-right p {
+    font-size: 1em;
+  }
+}
+
+/* REVIEWS */
+
+.reviews {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.reviews .lead {
+  margin: 1em auto 2em auto;
+  max-width: 500px;
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.review {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 350px;
+}
+
+.review img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.reviewer {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* tablet: 768px až 992px */
+@media (min-width: 768px) {
+  .reviews-list {
+    flex-direction: row;
+    justify-content: center;
+    gap: 60px;
+  }
+}
+
+/* Desktop breakpoint (nad 992px) */
+@media (min-width: 992px) {
+  .reviews {
+    padding: 60px 0;
+  }
+
+  .reviews-list {
+    gap: 80px;
+  }
+}
+
+/* 4 PICTURES */
+
+.four-pictures {
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+}
+
+.pictures-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+
+.picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Tablet & desktop: dvě řady po dvou */
+@media (min-width: 768px) {
+  .pictures-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+
+  .picture {
+    height: 100%;
+  }
+}
+
+/* FOOTER */
+
+.site-footer {
+  background: #363636;
+  /* tmavý podklad, lze upravit dle designu */
+  color: #fff;
+  text-align: center;
+  padding: 24px 0 18px 0;
+}
+
+.footer-contact {
+  display: inline-block;
+  color: var(--color-red-light);
+  font-weight: bold;
+  text-decoration: none;
+  margin-bottom: 12px;
+  font-size: 1.2em;
+}
+
+.footer-contact:hover,
+.footer-contact:focus {
+  color: var(--color-apricot);
+  text-decoration: underline;
+}
+
+.copyright {
+  font-size: 1em;
+  margin-top: 5px;
+}
